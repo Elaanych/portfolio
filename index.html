@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ilaanchik | Graphic Designer</title>
+    <title>ilaanchik | Graphic &amp; Brand Designer</title>
     <!-- Иконка сайта во вкладке браузера (используем латиницу) -->
     <link rel="icon" href="1 favicon site.png" type="image/png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
@@ -13,6 +13,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            gap: 16px;
             padding: 40px 0;
             position: relative; /* Важно для привязки наклеек */
             max-width: 1200px;
@@ -83,7 +84,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #888;
+            color: #595959;
             font-size: 12px;
             text-align: center;
             overflow: hidden;
@@ -106,7 +107,7 @@
         }
         .polaroid-info p {
             font-size: 13px;
-            color: #666;
+            color: #595959;
             margin: 0;
             line-height: 1.4;
         }
@@ -120,6 +121,7 @@
             padding: 0;
             line-height: 1.6;
             scroll-behavior: smooth; /* Плавный скролл при клике на якоря */
+            overflow-x: hidden;
         }
         .container {
             max-width: 1200px;
@@ -166,7 +168,28 @@
             font-size: 20px;
             color: #555555;
             max-width: 700px;
-            margin-bottom: 60px;
+            margin-bottom: 24px;
+        }
+        .hero-projects {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            font-size: 15px;
+            color: #595959;
+        }
+        .hero-projects a {
+            color: #111111;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #d4d4d4;
+            padding-bottom: 2px;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+        .hero-projects a:hover {
+            color: #2563eb;
+            border-color: #2563eb;
         }
 
         /* Специфичные размеры окошек */
@@ -187,7 +210,7 @@
         }
         .case-header p {
             font-size: 18px;
-            color: #666;
+            color: #595959;
             margin-bottom: 40px;
         }
 
@@ -250,7 +273,7 @@
             color: #2563eb;
         }
         .footer-copy {
-            color: #888;
+            color: #595959;
             font-size: 14px;
         }
 
@@ -291,18 +314,26 @@
             }
             .about-text {
                 font-size: 16px;
-                margin-bottom: 30px;
+                margin-bottom: 20px;
+            }
+            .hero-projects {
+                margin-bottom: 24px;
+                font-size: 14px;
             }
             
-            /* Уменьшаем высоту больших картинок-заглушек на мобилках */
+            /* На мобилках портрет оставляем компактным, а иллюстрации кейсов показываем целиком без обрезки */
             .hero img, 
-            .case-study img, 
-            .ph-hero-case, 
-            .ph-portrait, 
-            .ph-tall, 
-            .ph-wide {
+            .ph-portrait {
                 height: 300px !important;
                 margin-bottom: 30px !important;
+            }
+            .case-study img,
+            .ph-hero-case,
+            .ph-tall,
+            .ph-wide {
+                height: auto !important;
+                object-fit: contain !important;
+                margin-bottom: 20px !important;
             }
 
             /* Заголовки разделов кейсов */
@@ -366,31 +397,37 @@
             </div>
             <nav>
                 <a href="#portfolio">Portfolio</a>
-                <a href="#about">About</a>
+                <a href="#facts">About</a>
                 <a href="#contacts">Contacts</a>
             </nav>
         </header>
 
         <section class="hero" id="about">
-            <h1><span style="white-space: nowrap;">Graphic Designer & Art Director.</span><br>Создаю бренды и айдентику со смыслом.</h1>
+            <h1>Graphic &amp; Brand Designer.<br>Создаю бренды и айдентику со смыслом.</h1>
             <p class="about-text">
-                Привет, я ilaanchik. Я помогаю брендам обрести свое визуальное лицо: разрабатываю логотипы, фирменный стиль и комплексные визуальные системы с нуля. У меня профильное образование и сильная база в композиции. Я веду проект от мудбордов до готовых макетов, активно используя AI-инструменты для поиска креативных решений. В общем сделаю всё четко ;З
+                Привет, я Илаана (ilaanchik). Помогаю брендам обрести своё визуальное лицо: разрабатываю логотипы, фирменный стиль, упаковку и графику для соцсетей. У меня профильное образование в дизайне и сильная база в композиции. Веду задачи от мудборда до готовых макетов, аккуратно работаю с правками и активно использую AI-инструменты.
             </p>
-            <img src="p41.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 80px;">
+            <div class="hero-projects">
+                <span>Кейсы:</span>
+                <a href="#portfolio">01. ELAANYCH</a>
+                <a href="#portfolio-2">02. LP шар</a>
+                <a href="#portfolio-3">03. ARTEL</a>
+            </div>
+            <img src="p41.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 80px;" alt="Портрет дизайнера Илааны Чеботаревой">
         </section>
 
         <section class="case-study" id="portfolio">
             <div class="case-header">
                 <h2>ELAANYCH</h2>
-                <p>Brand Identity, Character Design & Art Direction</p>
+                <p>Brand Identity, Character Design &amp; Packaging</p>
             </div>
             
-            <img src="p2-preview.gif" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;">
+            <img src="p2-preview.gif" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;" alt="Превью бренда ELAANYCH" loading="lazy">
 
             <div class="grid-2">
                 <div class="text-block">
                     <h3>О проекте</h3>
-                    <p>ELAANYCH — бренд премиальных дизайнерских аксессуаров (кастомных брелков из клавиш механических клавиатур). Аудитория бренда — IT-специалисты, геймеры, дизайнеры и энтузиасты, ценящие эстетику качественных девайсов.</p>
+                    <p>ELAANYCH — запущенный бренд дизайнерских аксессуаров (кастомных брелоков из клавиш механических клавиатур) с реальными тиражами, заказами, сайтом и соцсетями. Аудитория бренда — IT-специалисты, геймеры, дизайнеры и энтузиасты, ценящие эстетику качественных девайсов.</p>
                 </div>
                 <div class="text-block">
                     <h3>Задача</h3>
@@ -402,52 +439,52 @@
                 <h3>Логотип и Типографика: Скрытые смыслы</h3>
             </div>
             <div class="grid-2">
-                <img src="p3-typography.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p4-letters.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p3-typography.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Типографика проекта ELAANYCH — шрифт Inter" loading="lazy">
+                <img src="p4-letters.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Построение знака ELAANYCH из букв E, L, A" loading="lazy">
             </div>
-            <img src="p5-face-close.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+            <img src="p5-face-close.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;" alt="Крупный план брелока-клавиши ELAANYCH" loading="lazy">
 
             <div class="text-block">
                 <h3>Продукт в среде (Технический минимализм)</h3>
-                <p>Для оптимизации контента я внедрила в рабочий процесс нейросети: обычные фото с телефона превращались в идеальную студийную предметную съемку.</p>
+                <p>Для оптимизации контента я внедрила в рабочий процесс нейросети: обычные фото с телефона превращались в аккуратную студийную предметную съемку.</p>
             </div>
             <div class="grid-3">
-                <img src="p6-product-1.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p6-product-2.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p6-product-3.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p6-product-1.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Предметное фото брелока ELAANYCH 1" loading="lazy">
+                <img src="p6-product-2.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Предметное фото брелока ELAANYCH 2" loading="lazy">
+                <img src="p6-product-3.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Предметное фото брелока ELAANYCH 3" loading="lazy">
             </div>
 
             <div class="text-block">
                 <h3>Эволюция бренда: 3D и Сторителлинг</h3>
                 <p>За строгим логотипом прячется живой персонаж. Когда хозяин не смотрит, брелок «оживает», пытаясь подражать своему владельцу, как восьмилетний ребенок. Эта концепция открыла двери для 3D-сцен и эмоционального мерча.</p>
             </div>
-            <img src="p7-basketball.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;">
+            <img src="p7-basketball.png" style="width: 100%; height: 500px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;" alt="3D-сцена с персонажем ELAANYCH" loading="lazy">
 
             <div class="grid-2">
-                <img src="p8-photo-1.png" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;">
-                <img src="p8-photo-2.png" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;">
+                <img src="p8-photo-1.png" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;" alt="3D-персонаж ELAANYCH в среде 1" loading="lazy">
+                <img src="p8-photo-2.png" style="width: 100%; height: 300px; object-fit: cover; border-radius: 8px;" alt="3D-персонаж ELAANYCH в среде 2" loading="lazy">
             </div>
 
             <div class="text-block">
                 <h3>Точки взаимодействия</h3>
             </div>
             <div class="grid-2">
-                <img src="p9-merch-tshirt.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p10-mockup-instagram.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p9-merch-tshirt.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Мерч-футболка ELAANYCH" loading="lazy">
+                <img src="p10-mockup-instagram.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Мокап соцсетей ELAANYCH" loading="lazy">
             </div>
             
-            <p style="text-align: center; color: #888; font-size: 14px; margin-top: 40px;">
-                Моя роль в проекте: Арт-дирекшн, разработка нейминга, логотип, AI-продакшен, дизайн упаковки, контент.
+            <p style="text-align: center; color: #595959; font-size: 14px; margin-top: 40px;">
+                Моя роль в проекте: визуальная концепция, нейминг, логотип, AI-продакшен, дизайн печатной упаковки и карточек, контент.
             </p>
         </section>
 
         <section class="case-study" id="portfolio-2">
             <div class="case-header">
                 <h2>LP шар</h2>
-                <p>Brand Identity, Packaging & Social Mission</p>
+                <p>Brand Identity, Packaging &amp; Social Mission</p>
             </div>
             
-            <img src="insta.png" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;" alt="Инста">
+            <img src="insta.png" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;" alt="Оформление соцсетей LP шар" loading="lazy">
 
             <div class="grid-2">
                 <div class="text-block">
@@ -465,8 +502,8 @@
                 <p>За основу был взят узнаваемый силуэт из логотипа. Вокруг него выстроена чистая журнальная эстетика (Editorial). Цветовая палитра сочетает фирменный воздушный синий цвет и теплые персиковые/кремовые акценты, транслирующие заботу. Вместо банального клипарта с шариками используется абстрактная 3D-графика, геометрия сфер и плавные линии лент.</p>
             </div>
             <div class="grid-2">
-                <img src="p28-logo.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p29-pattern.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p28-logo.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Логотип и персонаж LP шар" loading="lazy">
+                <img src="p29-pattern.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Фирменный паттерн LP шар" loading="lazy">
             </div>
 
             <div class="text-block">
@@ -474,8 +511,8 @@
                 <p>Чтобы сбалансировать доступный прайс высоким визуальным уровнем, была создана концептуальная серия брендированных макаронс. Это luxury-реквизит, демонстрирующий возможности айдентики на тактильных носителях. Естественные тени, мягкий свет и матовые текстуры подчеркивают премиальный подход к каждой детали.</p>
             </div>
             <div class="grid-3">
-                <img src="p30-cards.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="packaging.png" style="grid-column: span 2; width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Упаковка">
+                <img src="p30-cards.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Фирменные карточки LP шар" loading="lazy">
+                <img src="packaging.png" style="grid-column: span 2; width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Упаковка Macarons Collection LP шар" loading="lazy">
             </div>
 
             <div class="text-block">
@@ -483,31 +520,31 @@
                 <p>Центральным элементом айдентики и эмоциональным якорем проекта стала фирменная собачка из воздушных шаров. Этот образ выбран неслучайно: он мгновенно считывается как символ детства и радости, но благодаря чистым линиям, благородному синему оттенку и стилизации избегает излишней наивности.</p>
             </div>
             <div class="grid-3">
-                <img src="p27-gif-dog.gif" style="grid-column: span 2; width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Гиф собака">
-                <img src="p30-mascot.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p27-gif-dog.gif" style="grid-column: span 2; width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Анимация маскота LP шар" loading="lazy">
+                <img src="p30-mascot.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="3D-маскот собачка LP шар" loading="lazy">
             </div>
             
-            <p style="text-align: center; color: #888; font-size: 14px; margin-top: 40px;">
-                Моя роль в проекте: Art Direction, визуальная концепция бренда, разработка графического языка и упаковки, SMM-дизайн.
+            <p style="text-align: center; color: #595959; font-size: 14px; margin-top: 40px;">
+                Моя роль в проекте: визуальная концепция бренда, разработка графического языка и упаковки, SMM-дизайн.
             </p>
         </section>
 
         <section class="case-study" id="portfolio-3">
             <div class="case-header">
                 <h2><span style="color: #1A362D;">ARTEL</span></h2>
-                <p>SMM, Content & Social Media Identity</p>
+                <p>SMM, Content &amp; Social Media Identity</p>
             </div>
             
-            <img src="p11-preview-artel.png" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;">
+            <img src="p11-preview-artel.png" style="width: 100%; height: 600px; object-fit: cover; border-radius: 8px; margin-bottom: 40px;" alt="Превью проекта ARTEL" loading="lazy">
 
             <div class="grid-2">
                 <div class="text-block">
                     <h3>О проекте</h3>
-                    <p>Artel — бренд авторских дизайнерских украшений, созданных из ценных пород дерева (гренадил, венге, груша), перламутра и металла. Каждое изделие — это ручная работа с упором на природные фактуры и архитектурные формы.</p>
+                    <p>ARTEL — бренд авторских дизайнерских украшений, созданных из ценных пород дерева (гренадил, венге, груша), перламутра и металла. Каждое изделие — это ручная работа с упором на природные фактуры и архитектурные формы.</p>
                 </div>
                 <div class="text-block">
                     <h3>Задача</h3>
-                    <p>Упаковать бренд для digital-среды. Разработать контент-стратегию и Social Media айдентику, которая выделит продукт в ленте. Создать качественные фото-демонстрации продукта и внедрить новую визуальную систему.</p>
+                    <p>Упаковать бренд для digital-среды. Разработать контент-стратегию и Social Media айдентику, которая выделит продукт в ленте. Создать серию фото-демонстраций продукта и внедрить новую визуальную систему.</p>
                 </div>
             </div>
 
@@ -516,46 +553,46 @@
                 <p>Основой новой айдентики для соцсетей стали минималистичные черно-белые силуэты деревьев — тонкая отсылка к происхождению материалов. Чтобы разбавить строгий монохром, в систему был внедрен благородный <span style="color: #1A362D; font-weight: bold;">глубокий хвойный</span> акцентный цвет.</p>
             </div>
             <div class="grid-2">
-                <img src="p12-pattern.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p13-palette.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p12-pattern.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Графический паттерн ARTEL" loading="lazy">
+                <img src="p13-palette.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Цветовая палитра ARTEL" loading="lazy">
             </div>
 
             <div class="text-block">
-                <h3>Art Direction & Product Photography</h3>
-                <p>Ключевой этап работы — создание визуального контентного ряда. Я организовала съемки, сделав фокус на том, как серьги взаимодействуют с телом, подчеркивая их правильную посадку, масштаб и продолжение линий анатомии.</p>
+                <h3>Product Photography &amp; Контент-продакшен</h3>
+                <p>Ключевой этап работы — серийный продакшен визуального контента (около 50 публикаций в единой стилистике). Я организовала съемки, сделав фокус на том, как серьги взаимодействуют с телом, подчеркивая их правильную посадку, масштаб и продолжение линий анатомии.</p>
             </div>
             <div class="grid-3">
-                <img src="p14-earrings.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p15-packaging.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p16-bagels.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p14-earrings.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Съёмка серёг ARTEL" loading="lazy">
+                <img src="p15-packaging.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Мокап упаковки ARTEL" loading="lazy">
+                <img src="p16-bagels.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Предметная съёмка украшений ARTEL" loading="lazy">
             </div>
 
             <div class="text-block">
-                <h3>Social Media Design & Touchpoints</h3>
-                <p>Новая айдентика была масштабирована на digital-носители и полиграфию, создав единую бесшовную среду для покупателя.</p>
+                <h3>Social Media Design &amp; Touchpoints</h3>
+                <p>Новая айдентика была масштабирована на digital-носители и мокапы выставочных материалов, создав единую цельную среду для покупателя.</p>
             </div>
             <div class="grid-2">
-                <img src="p17-instagram.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
-                <img src="p18-stand.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;">
+                <img src="p17-instagram.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Сетка Instagram для ARTEL" loading="lazy">
+                <img src="p18-stand.png" style="width: 100%; height: 400px; object-fit: cover; border-radius: 8px;" alt="Мокап выставочного стенда ARTEL" loading="lazy">
             </div>
             
-            <p style="text-align: center; color: #888; font-size: 14px; margin-top: 40px;">
-                Моя роль в проекте: SMM-дизайн, разработка визуальной концепции, product-фотография, копирайтинг.
+            <p style="text-align: center; color: #595959; font-size: 14px; margin-top: 40px;">
+                Моя роль в проекте: SMM-дизайн, разработка визуальной концепции, product-фотография, ретушь, копирайтинг.
             </p>
         </section>
 
         <section class="cards-section" id="facts">
             <div class="cards-header">
-                <h2>Немного об <span style="color: #0037DD;">ilaanchik'e</span></h2>
-                <p>Я очень веселая, ответственная девченка и вот несколько интересных фактов обо мне.</p>
+                <h2>Немного об <span style="color: #2563eb;">ilaanchik'e</span></h2>
+                <p>Я весёлая и ответственная, а вот несколько фактов обо мне:</p>
             </div>
 
             <div class="polaroid-container">
-                <img src="sticker.png" class="polaroid-sticker" alt="Стикер слева">
+                <img src="sticker.png" class="polaroid-sticker" alt="Стикер слева" loading="lazy">
 
                 <div class="polaroid-card" style="transform: rotate(-5deg); z-index: 1;">
                     <div class="polaroid-image">
-                        <img src="p36-keyboards.png" alt="резьба">
+                        <img src="p36-keyboards.png" alt="Механические клавиатуры и брелоки" loading="lazy">
                     </div>
                     <div class="polaroid-info">
                         <h3>Скупила полсотни клав</h3>
@@ -563,39 +600,39 @@
                     </div>
                 </div>
 
-                <div class="polaroid-card" style="transform: rotate(3deg); margin-left: -10px; margin-top: 15px; z-index: 2;">
+                <div class="polaroid-card" style="transform: rotate(3deg); margin-top: 15px; z-index: 2;">
                     <div class="polaroid-image">
-                        <img src="p37.png" alt="Резьба">
+                        <img src="p37.png" alt="Резьба по дереву" loading="lazy">
                     </div>
                     <div class="polaroid-info">
                         <h3>Резьба по дереву</h3>
-                        <p>На досуге часто вырезаю что нибудь из дерво. Мечтаю свой дом полностью украсить ручной работой.</p>
+                        <p>На досуге часто вырезаю что-нибудь из дерева. Мечтаю свой дом полностью украсить ручной работой.</p>
                     </div>
                 </div>
 
-                <div class="polaroid-card" style="transform: rotate(-3deg); margin-left: -10px; margin-top: -10px; z-index: 3;">
+                <div class="polaroid-card" style="transform: rotate(-3deg); margin-top: -10px; z-index: 3;">
                     <div class="polaroid-image">
-                        <img src="p33.png" alt="Птюч">
+                        <img src="p33.png" alt="Птюч" loading="lazy">
                     </div>
                     <div class="polaroid-info">
                         <h3>Старичок в дизайне</h3>
-                        <p>С 8 класса выполняю фриланс заказы. В 10ом уже работала с ребятами из Птюч</p>
+                        <p>С 8-го класса выполняю фриланс-заказы. В 10-м уже работала с ребятами из Птюч.</p>
                     </div>
                 </div>
 
-                <div class="polaroid-card" style="transform: rotate(6deg); margin-left: -10px; margin-top: 20px; z-index: 4;">
+                <div class="polaroid-card" style="transform: rotate(6deg); margin-top: 20px; z-index: 4;">
                     <div class="polaroid-image" style="background-color: #111; color: #fff;">
-                        <img src="p38.png" alt="Соня">
+                        <img src="p38.png" alt="Соня" loading="lazy">
                     </div>
                     <div class="polaroid-info">
                         <h3>Соня</h3>
-                        <p>Могу заснуть где угодно и как угодно. Если все дела сделаны спать по 16 часов не проблема.</p>
+                        <p>Могу заснуть где угодно и как угодно. Если все дела сделаны, спать по 16 часов — не проблема.</p>
                     </div>
                 </div>
 
-                <div class="polaroid-card" style="transform: rotate(-6deg); margin-left: -10px; margin-top: -15px; z-index: 5;">
+                <div class="polaroid-card" style="transform: rotate(-6deg); margin-top: -15px; z-index: 5;">
                     <div class="polaroid-image">
-                        <img src="p40.png" alt="КИНО">
+                        <img src="p40.png" alt="Съёмки и кино" loading="lazy">
                     </div>
                     <div class="polaroid-info">
                         <h3>Съемки и кино</h3>
@@ -603,7 +640,7 @@
                     </div>
                 </div>
 
-                <img src="sticker.png" class="polaroid-sticker-right" alt="Стикер справа">
+                <img src="sticker.png" class="polaroid-sticker-right" alt="Стикер справа" loading="lazy">
             </div>
         </section>
     </div>
@@ -620,7 +657,7 @@
                 <div class="footer-links">
                     <a href="tel:89779350301">8 (977) 935-03-01</a>
                     <a href="mailto:ilaana0legovna@gmail.com">ilaana0legovna@gmail.com</a>
-                    <a href="https://t.me/ilaanchikc" target="_blank">Telegram (@ilaanchikc)</a>
+                    <a href="https://t.me/ilaanchikc" target="_blank" rel="noopener noreferrer">Telegram (@ilaanchikc)</a>
                 </div>
                 <div class="footer-copy">
                     &copy; 2026
